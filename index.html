@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Post de Instagram</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1>Instagram 📷</h1>
+  </header>
+
+  <main>
+    <article class="post-card">
+      <header class="post-header">
+        <div class="post-user">
+          <img class="profile-photo" src="https://picsum.photos/40" alt="Foto de perfil del usuario">
+          <div class="user-meta">
+            <h2>Gabinhov7</h2>
+            <p class="location">Caracas, Venezuela</p>
+          </div>
+        </div>
+        <button class="more-btn" type="button" aria-label="Más opciones"><i class="fa-solid fa-ellipsis-vertical"></i></button>
+      </header>
+
+      <section class="post-image-wrap">
+        <img class="post-image" src="https://cdn.phototourl.com/free/2026-05-28-b539ad06-243e-4e1a-91cf-851706636ecb.jpg" alt="Foto principal del post">
+      </section>
+
+      <section class="post-actions">
+        <button class="action-btn action-like" type="button" aria-label="Me gusta" aria-pressed="false">
+          <i class="fa-regular fa-heart" aria-hidden="true"></i>
+        </button>
+        <button class="action-btn" type="button" aria-label="Comentar">
+          <i class="fa-regular fa-comment" aria-hidden="true"></i>
+        </button>
+        <button class="action-btn" type="button" aria-label="Compartir">
+          <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
+        </button>
+        <button class="action-btn action-save" type="button" aria-label="Guardar">
+          <i class="fa-regular fa-bookmark" aria-hidden="true"></i>
+        </button>
+      </section>
+
+      <section class="post-content">
+        <p class="likes-row">
+          <i class="fa-solid fa-heart likes-heart" aria-hidden="true"></i>
+          <strong id="likes-count" data-base-likes="1204">1,204 Me gusta</strong>
+        </p>
+        <p>
+          <strong>Gabinhov7</strong>
+          Mi hijo Loki acostado 🐺
+        </p>
+        <p>Ver los 32 comentarios</p>
+        <p>Hace 2 horas</p>
+      </section>
+
+      <footer class="post-footer">
+        <form>
+          <input id="comentario" type="text" name="comentario" placeholder="Escribe un comentario...">
+          <button type="submit">
+            <i class="fa-solid fa-chevron-right 2x" aria-hidden="true"></i>
+          </button>
+        </form>
+      </footer>
+    </article>
+
+    <section class="dynamic-feed">
+      <div id="dynamic-cards" class="dynamic-grid"></div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
